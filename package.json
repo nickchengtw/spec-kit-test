@@ -1,0 +1,12 @@
+{
+  "name": "compound-interest-calculator",
+  "version": "1.0.0",
+  "description": "A simple compound interest calculator",
+  "main": "src/js/calculator.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
