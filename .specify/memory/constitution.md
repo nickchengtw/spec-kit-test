@@ -1,50 +1,44 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
 
-## Core Principles
+- **Version Change**: none → 1.0.0
+- **Added Principles**:
+  - I. 建立高品質 (Establish high quality)
+  - II. 可被 testable (Be testable)
+  - III. Minimum Viable Product (MVP)
+  - IV. 不要 overdesign (Don't overdesign)
+  - V. 一率使用正體中文 (Always use Traditional Chinese)
+- **Templates Requiring Updates**:
+  - ✅ `.specify/templates/plan-template.md` (No changes needed, constitution check is generic)
+  - ✅ `.specify/templates/spec-template.md` (No changes needed, principles are compatible)
+  - ✅ `.specify/templates/tasks-template.md` (No changes needed, principles are compatible)
+- **Follow-up TODOs**: None
+-->
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+# spec-kit-test 專案守則
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## 核心原則
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### I. 建立高品質
+高品質的產出是我們的首要目標。這意味著程式碼必須是乾淨、高效且易於維護的。
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### II. 可被 testable
+所有功能都必須是可測試的。在開發過程中，應優先考慮可測試性，並撰寫單元測試與整合測試以確保功能的正確性。
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Minimum Viable Product (MVP)
+我們專注於交付最小可行產品。這幫助我們快速驗證想法，並根據使用者回饋進行迭代，避免不必要的功能開發。
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### IV. 不要 overdesign
+避免過度設計。我們應該專注於當前需求，設計出簡潔有效的解決方案，而不是為未來可能不會出現的問題設計複雜的架構。
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### V. 一率使用正體中文
+所有文件、註解和使用者介面都必須使用正體中文。這確保了團隊成員之間的溝通一致性。
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## 開發工作流程
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+所有功能的開發都應遵循清晰、一致的流程，以確保品質和效率。
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+## 治理
+本守則高於所有其他實踐。任何修改都必須經過團隊審核、文件化，並制定遷移計劃。
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**版本**: 1.0.0 | **批准日期**: 2025-11-11 | **最後修訂**: 2025-11-11
